@@ -11,12 +11,13 @@ const App = () => {
   const part3 = 'State of a component';
   const exercises3 = 14;
 
+  const parts = [part1, part2, part3];
+  const excs = [exercises1, exercises2, exercises3];
+
   return (
     <div>
       <Header course={course} />
-      <Content part={part1} exercise={exercises1} />
-      <Content part={part2} exercise={exercises2} />
-      <Content part={part3} exercise={exercises3} />
+      <Content parts={parts} excs={excs} />
       <Total exc1={exercises1} exc2={exercises2} exc3={exercises3} />
     </div>
   );
